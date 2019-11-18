@@ -4,3 +4,4 @@
  - add means to include other documents into current document
  - add toc insertion
  - fix links to local documents
+ - make title optional if `#` is present
