@@ -1,4 +1,4 @@
- - switch config to [](https://github.com/davidtheclark/cosmiconfig)
+ - switch config to [cosmiconfig](https://github.com/davidtheclark/cosmiconfig)
  - fix documentation
  - add Jira support (linking to tickets by specifying the ticket name or use Confluence macro)
  - add means to include other documents into current document
